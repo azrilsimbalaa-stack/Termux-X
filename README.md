@@ -1,0 +1,2 @@
+# Termux-X
+Termux os
